@@ -8,6 +8,14 @@ A persistent, GPU-ready Linux workstation in Docker. Access your desktop, audio,
 
 DeskHarbor is for a Linux x86-64 Docker host. The thin client can be Linux, macOS, Windows or a phone. CPU mode works without NVIDIA; the optional GPU mode adds a CUDA development image and requires working host NVIDIA drivers and NVIDIA Container Toolkit. The GNOME/VNC desktop uses software graphics. With NVIDIA mode enabled and graphics driver libraries available, the Chrome launcher selects ANGLE/Vulkan for GPU-backed web content. Other desktop applications do not automatically gain accelerated OpenGL.
 
+## Demo
+
+https://github.com/user-attachments/assets/37a0bed8-f425-4c7b-9f9b-dec53e986b68
+
+A 1:53 walkthrough with English captions: configure the workstation, review the settings and open the desktop in a browser. Docker prerequisites are already installed; the desktop demo uses a prebuilt image.
+
+Read [Desk Harbor: My Pragmatic (and Very Opinionated) Remote Workstation](https://orazioscicolone.it/posts/2026-11-06-desk-harbor-remote-workstation/) for the motivation, architecture and trade-offs behind the project.
+
 ## Start here
 
 **New installation? Follow the [step-by-step installation guide](docs/installation.md).** It covers preparing Ubuntu, installing Docker, downloading DeskHarbor, choosing credentials and opening your first desktop. Other Linux distributions have separate prerequisite links.
